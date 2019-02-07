@@ -52,7 +52,7 @@ HEADから2件のコミットメッセージ
 `git commit --amend`  
 最後  
 `git rebase --continue`
-## ログ表示
+### ログ表示
 `git log`  
   
 すごいログ  
