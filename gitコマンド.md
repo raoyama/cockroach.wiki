@@ -51,6 +51,11 @@ HEADから2件のコミットメッセージ
 `git commit --amend`  
 最後  
 `git rebase --continue`
+## ログ表示
+`git log`  
+  
+すごいログ  
+`git log --graph --name-status --pretty=format:"%C(red)%h %C(green)%an %Creset%s %C(yellow)%d%Creset"`
 ## たまに使うgitコマンド
 ### 間違えてpushした内容を取り消す（全てなかったことにする）
 直前のコミットを取り消す  
