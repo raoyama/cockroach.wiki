@@ -6,12 +6,24 @@
 `git checkout "ブランチ名"`  
 ### ブランチを作成する＆使ってるブランチを作成したブランチに変更する
 `git checkout -b "ブランチ名"`  
+### ファイルを追加
+`git add ファイル名`
+### コミット
+`git commit`  
+変更分を自動で判別してコミット  
+`git commit -am "コメント"`  
+※-aで自動判別 -mがコミットコメント入力 新規追加ファイルはaddしてないとダメ  
+直前のコミットを修正  
+`git commit --amend`  
+※修正前のコミットをプッシュしてしまっていた場合、同じ履歴でコンフリクトが発生
 ### 新規作成したブランチをリモートへプッシュする
 git push origin "ブランチ名"`
 ### 不要になったブランチを削除する
 `git branch --delete "ブランチ名"`  
 マージしたかを気にせず削除  
-`git branch -D "ブランチ名"`
+`git branch -D "ブランチ名"`  
+リモートのブランチを削除  
+`git push --delete origin "ブランチ名"`
 ### ローカルの変更取り消し
 `git checkout .`  
 新規で追加したファイルもまとめて取り消す  
@@ -37,4 +49,15 @@ commitを取り消し
 最新をふくめ、過去4つ分のコミットを打ち消す  
 `git revert HEAD~3`  
 コンフリクトは発生しないのでそのままpush  
-`git push origin master`
+`git push origin master`  
+  
+### ブランチの一覧を表示
+ローカルのブランチ  
+`git branch`  
+リモートのブランチ  
+`git branch --remote`
+ローカルとリモートの全て  
+`git branch --all`  
+  
+### ファイル名を変更、移動
+`git mv 変更前ファイル名 変更後ファイル名`
