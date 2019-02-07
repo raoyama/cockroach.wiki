@@ -1,4 +1,5 @@
 [Home](Home)
+[色々コマンド](https://qiita.com/konweb/items/621722f67fdd8f86a017)
 ## よく使うgitコマンド
 ### ブランチを作成する
 `git branch "ブランチ名"`  
