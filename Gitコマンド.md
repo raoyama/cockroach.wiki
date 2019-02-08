@@ -1,6 +1,6 @@
 [Home](Home)  
-[参考1](https://qiita.com/konweb/items/621722f67fdd8f86a017)  
-[参考2](http://www-creators.com/archives/category/git)
+[参考1:Qiita](https://qiita.com/konweb/items/621722f67fdd8f86a017)  
+[参考2:www-creators](http://www-creators.com/archives/category/git)
 ## よく使うgitコマンド
 ### ブランチを作成する
 `git branch "ブランチ名"`  
