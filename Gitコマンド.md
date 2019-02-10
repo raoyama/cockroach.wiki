@@ -47,9 +47,9 @@ commitを取り消し
 modeのデフォルトは--mixed（変更した状態は残したまま）  
 commitを指定すると指定したコミットをした状態に戻る  
 ### 特定のバージョンに戻す
-`git checkout <id> *`  
+`git checkout <commit> *`  
 ### 特定のバージョンと比較
-`git show <id> --word-diff=color`  
+`git show <commit> --word-diff=color`  
 ### コミットメッセージの修正
 HEADから2件のコミットメッセージ  
 `git rebase -i HEAD~2`  
